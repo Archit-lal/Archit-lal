@@ -13,7 +13,6 @@ The Futurist Sage.
 ### Now
 
 - **Investing** as a General Partner at [Atland Ventures](https://atlandventures.com).
-- **Running** a 0→1 accelerator I co-founded for student builders.
 - Cooking in stealth
 
 ### Built
@@ -24,6 +23,7 @@ The Futurist Sage.
 - **Belfort AI** — a voice agent that buys and sells just by talking.
 - **[Altivis](https://altivis-rho.vercel.app/)** — an agent that talks to your users so you actually hear them.
 - **[Manifest](https://sagepartners.vc/portfolio/archit/projects/manifest)** — lets people with late-stage ALS speak through a brain-computer interface.
+- - **Started**  0→1 accelerator for student builders at University of Minnesota
 
 ### Writing
 
