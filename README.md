@@ -12,12 +12,13 @@ The Futurist Sage.
 
 ### Now
 
-- **Building** omi.me
 - **Investing** as a General Partner at [Atland Ventures](https://atlandventures.com).
 - **Running** a 0→1 accelerator I co-founded for student builders.
+- Cooking in stealth
 
 ### Built
 
+- Worked at Omi.me
 - **[geteventful.com](https://geteventful.com)** — infrastructure for agents to host IRL events, fronted as a service running highly curated ICP dinners for B2B companies. Hit six figures annualized revenue.
 -  **Edith AI** — sub-$25 AR glasses that caption the world for people who can't hear it.
 - **Belfort AI** — a voice agent that buys and sells just by talking.
